@@ -23,6 +23,6 @@
         "@heroicons/vue": "^2.2.0",
         "@inertiajs/vue3": "^3.9.1",
         "@vitejs/plugin-vue": "^6.0.10",
-        "dompurify": "^3.4.17"
+        "dompurify": "^3.5.0"
     }
 }
